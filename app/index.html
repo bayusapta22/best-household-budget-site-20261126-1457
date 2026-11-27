@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Mahendra — Anggaran Rumah Tangga</title>
+<meta name="description" content="Anggaran rumah tangga Keluarga Mahendra: pemasukan, pengeluaran, anggaran per kategori, tujuan tabungan, dan laporan — semua dalam satu situs yang berjalan offline.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">💰 Dompet Mahendra</a>
+  <nav aria-label="Navigasi utama">
+    <a href="#/">Dashboard</a>
+    <a href="#/transaksi">Transaksi</a>
+    <a href="#/anggaran">Anggaran</a>
+    <a href="#/tujuan">Tujuan</a>
+    <a href="#/laporan">Laporan</a>
+  </nav>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="wrap">
+  <p>Dompet Mahendra — situs anggaran fiktif Keluarga Mahendra (Jakarta Selatan), dibuat untuk bounty make.fun “Make the best household budget site”. Semua angka dihitung dari satu dataset di <code>app/data.js</code>; tidak ada data yang diambil dari internet. Dibangun dengan berkas statis, tanpa build step.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

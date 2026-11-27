@@ -1,0 +1,96 @@
+/* Dompet Mahendra — system font stack only, no webfonts, no network. */
+:root {
+  --ink: #1c2733;
+  --muted: #5b6b7a;
+  --line: #dfe5ea;
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --green: #2e7d32;
+  --red: #c62828;
+  --blue: #1565c0;
+  --amber: #b58900;
+  --accent: #14532d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+a { color: var(--blue); }
+h1 { font-size: 1.7rem; margin: 0.4rem 0 0.6rem; }
+h2 { font-size: 1.05rem; margin: 0 0 0.6rem; }
+p { margin: 0.4rem 0; }
+.lede { color: var(--muted); max-width: 62ch; }
+.muted { color: var(--muted); }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 18px; }
+.top { background: var(--accent); color: #fff; display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; padding: 12px 20px; position: sticky; top: 0; z-index: 5; }
+.brand { color: #fff; font-weight: 800; font-size: 1.15rem; text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.top nav a { color: #d7e8dc; text-decoration: none; padding: 4px 8px; border-radius: 6px; }
+.top nav a:hover { background: #ffffff22; color: #fff; }
+.top nav a.active { background: #fff; color: var(--accent); font-weight: 700; }
+main.wrap { padding-top: 20px; padding-bottom: 28px; }
+footer { color: var(--muted); font-size: 0.85rem; padding-bottom: 26px; }
+.hero { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: end; margin-bottom: 16px; }
+.month-pick label { display: block; font-size: 0.85rem; color: var(--muted); }
+select, input[type="number"], input[type="date"], input[type="search"], input[type="text"] { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--ink); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+.cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; }
+.grid-2 .card, .cards .card, .cards-3 .card { margin-bottom: 0; }
+.big { font-size: 1.45rem; font-weight: 800; margin: 0.2rem 0; }
+.big .muted { font-size: 0.95rem; font-weight: 400; }
+.in { color: var(--green); }
+.out { color: var(--red); }
+.save { color: var(--blue); }
+.warn { color: var(--amber); }
+.btn { display: inline-block; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 8px; padding: 7px 12px; font: inherit; cursor: pointer; text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { filter: brightness(0.96); }
+.alert { background: #fdf0ef; border: 1px solid #f3c1bd; color: #8f1d17; border-radius: 9px; padding: 10px 14px; }
+.ok-note { background: #eaf5ec; border: 1px solid #bfe0c5; color: #1e5c26; border-radius: 9px; padding: 10px 14px; }
+.bar { height: 10px; background: #e8edf0; border-radius: 6px; overflow: hidden; margin: 6px 0; }
+.bar-fill { height: 100%; border-radius: 6px; }
+.bar-fill.green { background: var(--green); }
+.bar-fill.amber { background: #e6a700; }
+.bar-fill.red { background: var(--red); }
+.bar-fill.blue { background: var(--blue); }
+.donut-wrap { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
+.donut-total { font-size: 1.05rem; font-weight: 800; fill: var(--ink); }
+.donut-label { font-size: 0.72rem; fill: var(--muted); }
+.legend { list-style: none; margin: 0; padding: 0; min-width: 210px; flex: 1; }
+.legend li { display: flex; gap: 8px; align-items: center; padding: 3px 0; }
+.legend li b { margin-left: auto; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.tx-list { list-style: none; margin: 0; padding: 0; }
+.tx-list li { display: flex; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid #eef1f4; }
+.tx-list li:first-child { border-top: 0; }
+.tx-ico { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; flex: none; }
+.tx-desc { flex: 1; min-width: 0; }
+.tx-desc small { display: block; color: var(--muted); font-size: 0.82rem; }
+.tx-list b { white-space: nowrap; }
+.budget-line, .goal-line { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; padding: 7px 0; border-top: 1px solid #eef1f4; }
+.budget-line:first-child, .goal-line:first-child { border-top: 0; }
+.budget-line > span:last-of-type, .goal-line > span:nth-child(2) { margin-left: auto; }
+.budget-line .bar, .goal-line .bar { flex-basis: 100%; }
+.goals { list-style: none; margin: 0; padding: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; }
+.filters label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
+.form-grid .btn { justify-self: start; }
+.rank { list-style: none; margin: 0 0 10px; padding: 0; }
+.rank li { padding: 6px 0; border-top: 1px solid #eef1f4; display: flex; gap: 8px; align-items: center; }
+.rank li:first-child { border-top: 0; }
+.rank b { margin-left: auto; }
+.legend-line { margin-top: 8px; }
+.axis { font-size: 11px; fill: var(--muted); font-family: inherit; }
+.grid { stroke: #e6ebef; stroke-width: 1; }
+.axis-line { stroke: #c3ccd4; stroke-width: 1; }
+.budget-card label, .goal-card label { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9rem; }
+.budget-card input, .goal-card input { width: 150px; }
+@media (max-width: 760px) {
+  .cards, .cards-3, .grid-2 { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 1.4rem; }
+  .big { font-size: 1.25rem; }
+  .top { padding: 10px 14px; }
+}
